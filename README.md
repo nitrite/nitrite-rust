@@ -24,8 +24,8 @@ Add to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-nitrite = "0.1"
-nitrite_derive = "0.1"
+nitrite = "1.0"
+nitrite_derive = "1.0"
 ```
 
 ### Basic Usage with Collections
