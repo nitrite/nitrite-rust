@@ -35,10 +35,10 @@ query it through the normal collection API — or use the higher-level `RagStore
 
 ```toml
 [dependencies]
-nitrite = "0.4"
-nitrite_vector = "0.4"
+nitrite = "1.0"
+nitrite_vector = "1.0"
 # a storage backend for the DiskANN path / durability:
-nitrite_fjall_adapter = "0.4"
+nitrite_fjall_adapter = "1.0"
 ```
 
 ## Quick start — collection API
