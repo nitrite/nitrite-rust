@@ -6,6 +6,14 @@
 
 **Nitrite** is an embedded NoSQL document database for Rust. It stores data as documents in collections and supports indexing, querying, and full ACID transactions.
 
+## Nitrite in other languages
+
+| Language | Package | Repo |
+|---|---|---|
+| Java/Kotlin | [org.dizitart:nitrite](https://central.sonatype.com/artifact/org.dizitart/nitrite) on Maven Central | https://github.com/nitrite/nitrite-java |
+| Rust | [nitrite](https://crates.io/crates/nitrite) on crates.io | this repo |
+| Flutter/Dart | [nitrite](https://pub.dev/packages/nitrite) on pub.dev | https://github.com/nitrite/nitrite-flutter |
+
 ## Features
 
 - **Embedded Database** - In-process, no separate server required
