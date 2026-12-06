@@ -8,6 +8,8 @@ repository = "https://github.com/nitrite/nitrite-rust"
 readme = "README.md"
 keywords = ["database", "spatial", "rtree", "geospatial"]
 categories = ["database", "science::geo"]
+documentation = "https://docs.rs/nitrite_spatial"
+homepage = "https://nitrite.dizitart.com/rust-sdk/getting-started/index.html"
 
 [dependencies]
 # Core nitrite dependency for error compatibility

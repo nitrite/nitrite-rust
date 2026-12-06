@@ -3,6 +3,9 @@
 [![Rust](https://github.com/nitrite/nitrite-rust/actions/workflows/rust.yml/badge.svg)](https://github.com/nitrite/nitrite-rust/actions/workflows/rust.yml)
 [![codecov](https://codecov.io/gh/nitrite/nitrite-rust/graph/badge.svg?token=cAta7fAFpR)](https://codecov.io/gh/nitrite/nitrite-rust)
 [![Discord](https://img.shields.io/discord/1565965879177519118?logo=discord&logoColor=white&label=Discord&color=5865F2)](https://discord.dizitart.com)
+[![Crates.io](https://img.shields.io/crates/v/nitrite.svg)](https://crates.io/crates/nitrite)
+[![docs.rs](https://docs.rs/nitrite/badge.svg)](https://docs.rs/nitrite)
+[![License](https://img.shields.io/crates/l/nitrite.svg)](https://github.com/nitrite/nitrite-rust/blob/main/LICENSE)
 
 **Nitrite** is an embedded NoSQL document database for Rust. It stores data as documents in collections and supports indexing, querying, and full ACID transactions.
 

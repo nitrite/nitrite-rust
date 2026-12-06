@@ -12,6 +12,8 @@ the `dbinspect-bridge` crate.
 repository = "https://github.com/nitrite/nitrite-rust"
 keywords = ["database", "nitrite", "debugging", "inspector"]
 categories = ["development-tools::debugging"]
+documentation = "https://docs.rs/nitrite-bridge"
+homepage = "https://nitrite.dizitart.com/rust-sdk/getting-started/index.html"
 readme = "README.md"
 
 [features]

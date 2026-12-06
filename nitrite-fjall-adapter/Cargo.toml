@@ -7,7 +7,9 @@ license = "Apache-2.0"
 repository = "https://github.com/nitrite/nitrite-rust"
 readme = "README.md"
 keywords = ["database", "storage", "fjall", "lsm-tree"]
-categories = ["database"]
+categories = ["database-implementations", "database"]
+documentation = "https://docs.rs/nitrite_fjall_adapter"
+homepage = "https://nitrite.dizitart.com/rust-sdk/getting-started/index.html"
 
 [dependencies]
 nitrite = { version = "1.0.3", path = "../nitrite" }

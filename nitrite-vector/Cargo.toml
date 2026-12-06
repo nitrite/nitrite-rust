@@ -8,6 +8,8 @@ repository = "https://github.com/nitrite/nitrite-rust"
 readme = "README.md"
 keywords = ["database", "vector", "hnsw", "ann", "rag"]
 categories = ["database", "science"]
+documentation = "https://docs.rs/nitrite_vector"
+homepage = "https://nitrite.dizitart.com/rust-sdk/getting-started/index.html"
 
 [dependencies]
 # Core nitrite dependency
